@@ -22,3 +22,6 @@ disable = [
 
 [per-file-ignores]
 "AGENTS.md" = ["MD057"]
+
+[MD076]
+allow-loose-continuation = true

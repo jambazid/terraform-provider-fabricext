@@ -22,7 +22,7 @@ terraform {
   required_providers {
     fabricext = {
       source  = "jambazid/fabricext"
-      version = "~> 0.7.3"
+      version = "~> 0.7.4"
     }
   }
 }
