@@ -168,7 +168,7 @@ jobs:
         uses: step-security/goreleaser-action@e91207bb836a83eca7cb8b2e61024bcb6dc3c458  # v7.3.0
         with:
           distribution: goreleaser
-          version: "~> v2.18.2"
+          version: "~> v2.20.6"
           args: release --clean ${{ steps.notes.outputs.release_notes_arg }}
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

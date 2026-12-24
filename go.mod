@@ -1,6 +1,6 @@
 module github.com/jambazid/terraform-provider-fabricext
 
-go 1.27.1
+go 1.27.5
 
 require (
 	github.com/Azure/azure-sdk-for-go/sdk/azcore v1.24.1
@@ -67,7 +67,7 @@ require (
 	go.yaml.in/yaml/v4 v4.0.0 // indirect
 	golang.org/x/crypto v0.60.0 // indirect
 	golang.org/x/mod v0.42.0 // indirect
-	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/net v0.64.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/text v0.44.0 // indirect

@@ -1,7 +1,6 @@
 [tools]
 "pipx:headroom-ai" = { version = "latest", extras = ["proxy", "mcp"] }
 "npm:tessl" = { version = "latest" }
-"npm:@anthropic-ai/claude-code" = "latest"
 "npm:actions-up" = "latest"
 "pipx:commitizen" = "latest"
 "pipx:yamllint" = "latest"
