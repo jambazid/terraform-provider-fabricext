@@ -14,7 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### 🚨 Security
 
-* Bump golang.org/x/net to v0.64.0 to resolve CVE-2026-97044 (high severity), a denial of service via unrestricted DNS label length in Unicode hostname conversion.
+* Build release binaries with Go 1.27.5 (previously 1.27.1) and bump golang.org/x/net to v0.64.0 to resolve CVE-2026-97044 (high severity), a denial of service via unrestricted DNS label length in Unicode hostname conversion. The Go update also resolves 13 other standard library vulnerabilities reachable from the provider.
 
 ## v0.7.3 - November 03, 2026
 

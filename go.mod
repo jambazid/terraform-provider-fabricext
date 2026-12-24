@@ -1,6 +1,6 @@
 module github.com/jambazid/terraform-provider-fabricext
 
-go 1.27.1
+go 1.27.5
 
 require (
 	github.com/Azure/azure-sdk-for-go/sdk/azcore v1.24.1
